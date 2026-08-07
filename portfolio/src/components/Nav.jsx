@@ -3,7 +3,6 @@ import { Link, useLocation } from 'react-router-dom'
 function Nav() {
   const location = useLocation()
 
-  const isHome = location.pathname === '/'
   const isWork = location.pathname.startsWith('/work') || location.hash === '#work'
   const isBlog = location.pathname.startsWith('/blog')
   const isContact = location.hash === '#contact'
@@ -15,11 +14,6 @@ function Nav() {
           Sean Mudibo
         </Link>
         <ul className="nav-links" role="list">
-          <li>
-            <Link to="/" className={isHome ? 'active' : ''}>
-              Home
-            </Link>
-          </li>
           <li>
             <Link to="/#work" className={isWork ? 'active' : ''}>
               My Work

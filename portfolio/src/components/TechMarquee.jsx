@@ -51,8 +51,7 @@ function TechMarquee() {
           <motion.div
             className={`marquee-track ${prefersReducedMotion ? 'reduced-motion' : ''}`}
             initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
+            animate="visible"
             variants={container}
           >
             {loopItems.map((tech, index) => (
