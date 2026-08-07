@@ -51,8 +51,13 @@ function CaseStudyPage() {
         </section>
 
         <section className="entry-section detail-card" aria-labelledby="constraints-title">
-          <h2 id="constraints-title">The constraints</h2>
-          <p>{study.constraints}</p>
+          <h2 id="constraints-title">Key Requirements</h2>
+          
+          <ul>
+            {study.requirements.map((requirement, index) => (
+              <li key={`${study.slug}-requirement-${index}`}>{requirement}</li>
+            ))}
+          </ul>
         </section>
 
         <section className="entry-section detail-card" aria-labelledby="built-title">
