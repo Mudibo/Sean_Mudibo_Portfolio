@@ -650,7 +650,31 @@ h2 {
 }
 
 .socials a {
+  width: 2.05rem;
+  height: 2.05rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-card);
+  border: 0.5px solid var(--color-border);
+  color: var(--color-text-secondary);
+  transition: transform 200ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
+}
+
+.socials a:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-purple);
   color: var(--color-purple);
+}
+
+.socials a:active {
+  transform: scale(0.98);
+}
+
+.socials svg {
+  width: 1.5rem;
+  height: 1.5rem;
 }
 
 .contact-form {
