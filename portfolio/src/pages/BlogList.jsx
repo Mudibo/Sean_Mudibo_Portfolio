@@ -7,7 +7,7 @@ function BlogList() {
   return (
     <section className="section" aria-labelledby="blog-list-title">
       <div className="container page-wrap">
-        <h1 id="blog-list-title" className="entry-title gradient-text">Blog</h1>
+        <h1 id="blog-list-title" className="entry-title gradient-text">My Blogs</h1>
         <div className="blog-list">
           {sortedPosts.map((post) => (
             <article key={post.slug} className="blog-list-item" aria-labelledby={`${post.slug}-title`}>

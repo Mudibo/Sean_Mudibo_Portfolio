@@ -2,6 +2,37 @@ import { Fragment, createElement } from 'react'
 
 export const posts = [
   {
+    slug: 'you-clicked-it-they-learned-from-it',
+    title: 'You Clicked It. They Learned From It.',
+    date: '2026-08-09',
+    excerpt:
+      'What if the everyday choices your customers make are revealing more about your business than you realize?',
+    content: createElement(
+      Fragment,
+      null,
+      createElement(
+        'p',
+        null,
+        'You search for a pair of running shoes online. You click on one. Then another. You leave without buying anything. A few days later, you return, and something feels different. The shoes are still there, but now you are also seeing running socks, sports watches, and a few other things that somehow fit what you were looking for. You open Spotify, and a playlist appears filled with songs you actually enjoy. Netflix seems to do the same with movies. Then your bank sends you a message asking whether you really made a transaction that looks unusual. You never sat down and told any of these companies what you wanted. You simply clicked, searched, watched, listened, bought, and moved on. So how did they know?'
+      ),
+      createElement(
+        'p',
+        null,
+        'The answer is hiding in something you probably never think twice about: the trail you leave behind. Every product you view, every song you skip, every purchase you make, and every transaction you complete adds another small piece to the picture. One interaction tells a business very little. Thousands of them can tell a very different story. People who bought one product often bought another. Customers who behaved one way often returned in a similar way. Sales rose at certain times and fell at others. Transactions that looked normal most of the time could suddenly look very different. Instead of creating a rule for every possible situation, businesses can allow systems to learn from what has happened before and use those patterns to make informed predictions about what might happen next. That is where machine learning quietly enters the story.'
+      ),
+      createElement(
+        'p',
+        null,
+        'Now bring that idea closer to home. Imagine an online shop in Nairobi noticing that customers who browse sneakers often end up buying socks or sportswear. After enough interactions, the shop could begin recommending those products to customers with similar behavior. A supermarket has a different problem. Every week, it has to decide how much milk, bread, or drinks to put on its shelves. Its sales history may contain patterns around weekends, holidays, promotions, and seasonal demand that are difficult to spot by simply looking at the numbers. A restaurant faces the same uncertainty every Friday evening: how much food should the kitchen prepare? Too little and customers leave disappointed. Too much and food may go to waste. What if the business could learn from its previous sales and anticipate demand before the evening begins? Suddenly, the data sitting quietly in the business is no longer just a record of the past. It becomes a glimpse into what could happen next.'
+      ),
+      createElement(
+        'p',
+        null,
+        'And perhaps that is the most interesting part. Machine learning does not need to run a business or replace the person making the decisions. It can simply reveal something that was already there but difficult to see. An online shop can understand its customers a little better. A supermarket can make a more informed decision about what to stock. A restaurant can prepare for demand instead of reacting to it. The same idea behind the recommendations you see on Amazon or Spotify can exist on a much smaller scale, using the information an ordinary business collects every day. Every purchase, every customer, every busy afternoon, every quiet Monday, and every product left sitting on a shelf leaves behind a clue. Most of the time, we simply move on to the next transaction, the next customer, the next day. But somewhere in all those ordinary moments, patterns are quietly taking shape. And perhaps the more interesting question is, what happens when someone finally notices them?'
+      ),
+    ),
+  },
+  {
     slug: 'dissecting-machine-learning',
     title: 'The Invisible Intelligence Behind Your Everyday Life',
     date: '2026-08-07',
@@ -27,27 +58,6 @@ export const posts = [
       ),
     ),
   },
-  {
-    slug: 'my-journey-in-computer-science',
-    title: 'Coming Soon : My Journey in Computer Science',
-    date: '2026-07-15',
-    excerpt:
-      'Coming Soon: A personal reflection on my experiences, challenges, and growth in the field of computer science.',
-    content: createElement(
-      Fragment,
-      null,
-      createElement(
-        'p',
-        null,
-        ''
-      ),
-      createElement(
-        'p',
-        null,
-        ''
-      )
-    ),
-  }
 ]
 
 // TODO: Replace placeholder post bodies with your final articles.
