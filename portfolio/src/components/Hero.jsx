@@ -50,7 +50,7 @@ function Hero() {
           </motion.p>
           <motion.p className="hero-subtext" variants={itemVariants}>
             Passionate about building applications and leveraging machine learning to 
-            solve real-world problems through clean, efficient, and user-focused solutions.
+            solve real-world problems.
           </motion.p>
 
           <motion.div variants={itemVariants} className="hero-actions">
