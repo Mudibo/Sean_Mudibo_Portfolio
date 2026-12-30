@@ -1,34 +1,31 @@
-import profileImage from '../assets/hero.png'
+
+
+import { Link } from 'react-router-dom'
 
 function AboutMe() {
   return (
     <section className="section" id="about" aria-labelledby="about-title">
       <div className="container">
         <article className="about-card">
-          <div className="about-media-wrap">
-            <img
-              src={profileImage}
-              alt="Sean Mudibo planning data workflows and systems architecture"
-              className="about-media"
-            />
-          </div>
           <div className="about-content">
             <div className="section-heading">
-              <h2 id="about-title" className="gradient-heading">Who am I?</h2>
+              <h2 id="about-title" className="gradient-heading">Meet the Developer</h2>
             </div>
             <p>
-              I'm Sean Mudibo, a Computer Science student driven by a curiosity to understand how software works, from the systems behind modern web applications to 
-              the algorithms that enable machines to learn from data. 
-              Building full stack applications has taught me how ideas evolve into products, 
-              while machine learning has shown me that software can do more than follow instructions. 
-              It can learn from data and make informed decisions.
+              I'm Sean Mudibo, a full-stack developer and machine learning engineer
+              from Strathmore University. I build end-to-end web applications and train predictive
+              Artificial Intelligence (AI) models to help people make smarter decisions with thier data.{' '}
+              <span className="about-cta-highlight">Have a business that needs a web presence, or an idea worth building together? You're in the right place.</span>
             </p>
-            <p>
-             I enjoy building technology that is practical, reliable, 
-             and designed with purpose. Whether I'm developing an application or experimenting with machine learning models, 
-             I value thoughtful engineering, continuous learning, and solving problems that matter. 
-             I'm always excited to take on new challenges, collaborate with others, and build software that people genuinely enjoy using.
-            </p>
+
+            <div className="about-cta-actions">
+              <Link to="/#contact" className="gradient-pill about-cta-button" aria-label="Contact Sean about your project">
+                Get in touch
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" className="about-cta-arrow">
+                  <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </Link>
+            </div>
           </div>
         </article>
       </div>
