@@ -55,13 +55,13 @@ function Hero() {
 
           <motion.div variants={itemVariants} className="hero-actions">
             {/* TODO: Add your resume file to public/resume.pdf or update this link target */}
-            <a className="gradient-pill" href="/resume.pdf" download>
+            <a className="gradient-pill" href="/resume.pdf" target="_blank" rel="noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="M12 3v11" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
                 <path d="m7.5 10.5 4.5 4.5 4.5-4.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
                 <path d="M4 18.5h16" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
               </svg>
-              Download CV
+              Preview My CV
             </a>
             <div className="hero-socials" aria-label="Social links">
               <a href="https://github.com/Mudibo" target="_blank" rel="noreferrer" aria-label="GitHub profile">
